@@ -34,7 +34,7 @@ HTML / CSS / JavaScript，地图使用 Leaflet 和 OpenStreetMap，托管在 Git
 
 ## 制作方式
 
-由我提出需求和偏好，借助 Codex 编写完成。这是我的第一个练手项目。
+由我提出需求和偏好，借助 Codex 编写完成。这是我的练手项目。
 
 ## 以后想做
 
