@@ -1,0 +1,72 @@
+:root{--ink:#183332;--muted:#526763;--paper:#f4f3ed;--line:#d8dfd8;--main:#1769aa;--bar:#a5487e;--food:#b65b20;--sweet:#7047b9;--green:#126659}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Microsoft YaHei",sans-serif}
+a{color:#155e82;text-underline-offset:3px}
+button,.button{font:inherit;cursor:pointer;border:1px solid var(--line);border-radius:10px;background:white;color:var(--ink);padding:8px 12px}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #dd902a;outline-offset:3px}
+.hero{background:#123c3b;color:#fff;padding:24px 20px 22px}
+.eyebrow{font-size:11px;font-weight:750;letter-spacing:.16em;color:var(--green)}
+.hero .eyebrow{color:#a3d9c6}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(28px,5vw,48px);letter-spacing:-.035em;line-height:1.2;margin:5px 0}
+.hero p{color:#d2e7df}
+.chips,.legend,.filters,.actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.chips{margin-top:13px}
+.chips span{border:1px solid #537873;border-radius:99px;padding:4px 10px;font-size:13px}
+main{max-width:1500px;margin:auto}
+.map-panel{background:white;border-bottom:1px solid var(--line);z-index:5}
+.map-top{display:flex;justify-content:space-between;align-items:center;padding:8px 14px}
+.map-top button{font-size:13px;padding:5px 10px}
+#map{height:40vh;min-height:240px;background:#e3e9e2;z-index:1}
+.legend{padding:9px 14px 0;font-size:12px;gap:7px 13px}
+.legend span{display:flex;align-items:center;gap:5px}
+.dot{width:11px;height:11px;border-radius:50%;display:inline-block}
+.main{background:var(--main)}.bar{background:var(--bar)}.food{background:var(--food)}.sweet{background:var(--sweet)}
+.map-note{font-size:12px;color:var(--muted);padding:5px 14px 10px}
+#map-error{padding:10px;color:#803b19}
+.itinerary{padding:20px 14px 36px;min-width:0}
+.section-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:5px}
+h2{font-size:27px;line-height:1.25}
+h3{font-size:19px;line-height:1.35}
+.progress{font-size:13px;background:#dcebe3;border-radius:99px;padding:5px 10px;white-space:nowrap}
+.intro,.muted{color:var(--muted);font-size:14px}
+.intro{margin:0 0 14px}
+.card,.budget{background:white;border:1px solid var(--line);border-radius:16px;padding:15px;margin:10px 0;box-shadow:0 2px 5px #18333208}
+.card{border-left:5px solid var(--main);background:white}
+.card.bar{border-left-color:var(--bar)}.card.food{border-left-color:var(--food)}.card.sweet{border-left-color:var(--sweet)}
+.card.visited{background:#e8f1e9}
+.card.selected{outline:2px solid var(--green)}
+.card-head{display:flex;align-items:flex-start;gap:10px}
+.number,.pin{display:grid;place-items:center;background:var(--main);color:white;font-weight:750;border:2px solid white;border-radius:50%;box-shadow:0 1px 5px #0005}
+.number{flex:none;width:30px;height:30px;font-size:14px}
+.number.bar{background:var(--bar)}.number.food{background:var(--food)}.number.sweet{background:var(--sweet)}
+.pin{width:30px;height:30px;font-size:14px}
+.pin.bar{background:var(--bar)}.pin.food{background:var(--food)}.pin.sweet{background:var(--sweet)}
+.card .time{font-size:13px;color:var(--green);font-weight:700}
+.card p{margin:8px 0;font-size:15px}
+.actions{margin-top:10px;gap:8px}
+.actions button,.actions .button{font-size:13px;padding:7px 10px;text-decoration:none}
+.button{display:inline-block}
+.primary{background:var(--green);color:white;border-color:var(--green)}
+.check{display:flex;align-items:center;gap:6px;font-size:14px;min-height:36px}
+input[type=checkbox]{width:19px;height:19px;accent-color:var(--green)}
+.filters{margin:10px 0}
+.filters button{font-size:13px}
+.filters button[aria-pressed=true]{background:var(--ink);color:white}
+.budget{margin:18px 0;background:#e4eee6}
+.budget p{margin-top:7px;font-size:14px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:18px}
+.leaflet-popup-content{font:14px/1.5 system-ui,sans-serif}
+.leaflet-popup-content p{margin:5px 0}
+.leaflet-container .leaflet-control-attribution{font-size:10px}
+@media(min-width:850px){
+ main{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(370px,.85fr);align-items:start}
+ .map-panel{position:sticky;top:0;border:1px solid var(--line);margin:18px 0 18px 18px;border-radius:16px;overflow:hidden}
+ #map{height:calc(100vh - 230px);min-height:420px}
+ .itinerary{padding:20px 22px 36px}
+ .hero{padding:26px max(24px,calc((100vw - 1460px)/2))}
+}
+@media(max-width:849px){
+ .map-panel{position:sticky;top:0}
+ .card{scroll-margin-top:55vh}
+}

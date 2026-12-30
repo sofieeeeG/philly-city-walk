@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#123c3b">
+  <title>费城 City Walk · 河滨路线</title>
+  <link rel="stylesheet" href="vendor/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="eyebrow">PHILADELPHIA · CITY WALK</div>
+    <h1>河滨滑冰与唐人街</h1>
+    <p>2027 年 1 月 7 日 · 周四 · 13:00–21:00</p>
+    <div class="chips"><span>约 4.3 英里步行</span><span>主路线 $65.80 / 人</span><span>34th Street 集合</span></div>
+  </header>
+  <main>
+    <section class="map-panel" aria-label="互动地图">
+      <div class="map-top"><strong>路线地图</strong><button id="fit" type="button">显示全程</button></div>
+      <div id="map" aria-label="费城路线地图"></div>
+      <p id="map-error" hidden>地图加载失败，请检查网络连接后刷新。下方行程和导航链接仍可使用。</p>
+      <div class="legend"><span><i class="dot main"></i>主路线</span><span><i class="dot bar"></i>酒吧</span><span><i class="dot food"></i>餐厅备选</span><span><i class="dot sweet"></i>甜品</span></div>
+      <p class="map-note">蓝色虚线为乘车示意，实线为步行示意。路线及距离为估算，施工时以现场指示为准。</p>
+    </section>
+    <section class="itinerary">
+      <div class="section-head"><div><div class="eyebrow">ITINERARY</div><h2>主路线</h2></div><span id="progress" class="progress">0 / 9 去过</span></div>
+      <p class="intro">点击站点定位地图，勾选已去过的地点。返程假设回到集合站。</p>
+      <div id="stops"></div>
+      <section class="budget"><h3>主路线预算</h3><p>每人 $65.80，3 人约 $197.40。人数更多时需重新核算全组 $200 的暂定上限。</p><p>午餐 $12 · 晚餐 $25（含税和小费）· 滑冰 $17 · SEPTA $5.80 · 购物 $3 · 备用 $3。</p></section>
+      <div class="section-head"><div><div class="eyebrow">OPTIONAL</div><h2>可选地点</h2></div></div>
+      <p class="intro">这些地点独立计价，未计入主路线。距离为从附近主路线站点出发的单程粗估。</p>
+      <div class="filters" id="filters" aria-label="筛选可选地点"></div>
+      <div id="options"></div>
+      <section class="budget"><h3>出发前检查</h3><p>滑冰场次和余票需自行确认。天气、临时停场和施工可能变化。</p><p><a href="https://www.septa.org/alerts/" target="_blank" rel="noopener">SEPTA 公告</a> · <a href="https://forecast.weather.gov/MapClick.php?lat=39.95&amp;lon=-75.16" target="_blank" rel="noopener">天气预报</a> · <a href="https://www.phila.gov/services/streets-sidewalks-alleys/street-closures/" target="_blank" rel="noopener">封路信息</a></p><p>雨天可延长市场、超市和餐厅停留。厕所优先在市场使用，河滨可查看 <a href="https://www.visitphilly.com/articles/philadelphia/public-restrooms/" target="_blank" rel="noopener">公共厕所位置</a>。</p></section>
+    </section>
+  </main>
+  <footer>地图数据 © OpenStreetMap contributors · 信息核对于 2026-12-29 · 勾选状态保存在当前浏览器</footer>
+  <script src="vendor/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
